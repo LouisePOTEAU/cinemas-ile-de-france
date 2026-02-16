@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
